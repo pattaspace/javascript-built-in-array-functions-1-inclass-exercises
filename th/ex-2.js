@@ -9,6 +9,14 @@
 */
 
 // Start coding here
+function addBonusForSelectedDepartment(employeeInfo, bonus, department) {
+  const totalSalary = employeeInfo
+      .filter((employee) => employee.department === department)
+      .map((employee) => employee.salary + bonus)
+      .reduce((acc, curr) => acc + curr, 0);
+  return totalSalary;
+
+}
 
 const employeeInfo = [
   {
